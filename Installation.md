@@ -1,7 +1,7 @@
-## Before You Start
+### Before You Start
 
-## RAPD Installation
+### RAPD Installation
 
-## Setting Up the Databases
+### Setting Up the Databases
 
-## Crystallography Programs
+### Crystallography Programs
