@@ -13,7 +13,7 @@
 
 ### How detector files work in RAPD
 
-### How to make my own detector file
+### How to make your own detector file
 
 ### Where are the detector files?
 Detector files currently exist in two different locations in the src directory.
