@@ -13,6 +13,8 @@
 
 ### How detector files work in RAPD
 
+### What's in detector files
+
 ### How to make your own detector file
 
 ### Where are the detector files?
