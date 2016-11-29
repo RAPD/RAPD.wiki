@@ -1,4 +1,15 @@
 ### Current detector files
+* adsc.py
+* adsc_q315.py
+* dectris_pilatus6m.py
+* mar.py
+* redis_monitor.py
+* rayonix_mx300.py
+* rayonix_mx300hs.py
+* necat_adsc_q315.py
+* necat_adsc_q315_test.py
+* sercat_rayonix_mx300.py
+* sercat_rayonix_mx300hs.py
 
 ### How detector files work in RAPD
 
