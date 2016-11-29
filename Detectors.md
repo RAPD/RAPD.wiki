@@ -1,5 +1,3 @@
-# Detectors
-
 ### Current detector files
 
 ### How detector files work in RAPD
